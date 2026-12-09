@@ -30,6 +30,12 @@
 - 新增 `.gitattributes`：`gradlew` 强制 LF，避免 Windows 克隆后在 Linux/macOS 上执行报 `$'\r'`。
 - `.gitignore` 重写，补齐 `.idea/`、密钥文件、打包产物。
 
+#### 4. 发布可安装的 Release 包
+- 打 `assembleGoogleRelease`（`minifyEnabled` + `shrinkResources`），APK 由 6.8 MB 降到 3.5 MB。
+- 因仓库不含正式签名证书，release 包临时用调试证书签名，挂到 GitHub Releases（tag `v3.621`）供直接下载。
+- 由此带来的限制已写进 README 与 Release 说明：与商店版签名不同，**不能覆盖升级**，安装前需备份并卸载旧版。
+- 真机验证：release 包覆盖安装在原调试包之上（同一调试证书），课表、天气、课程数据均正常；联系作者弹窗（含两个邮箱）在混淆后的包中排版无异常。
+
 ---
 
 ### 2026-12-09（下）

@@ -3,7 +3,7 @@
 一个干净、够用的安卓课程表 App：数据全在本地、无账号、无广告。
 本项目基于 [WakeUp 课程表开源版](https://github.com/YZune/WakeupSchedule_Kotlin)（Apache 2.0）改造，在其基础上重做了上课提醒、加入了长按拖拽调课与主页天气。
 
-[Google Play](https://play.google.com/store/apps/details?id=com.baishihao.kedebiao.pro) ｜ [酷安](https://www.coolapk.com/apk/159120) ｜ [更新日志](CHANGELOG.md)
+[下载 APK](https://github.com/white055510-dev/kedebiao/releases/latest) ｜ [Google Play](https://play.google.com/store/apps/details?id=com.baishihao.kedebiao.pro) ｜ [酷安](https://www.coolapk.com/apk/159120) ｜ [更新日志](CHANGELOG.md)
 
 ---
 
@@ -51,13 +51,23 @@
 
 ## 下载
 
+### 直接下 APK（不用商店）
+
+**[→ 下载最新版 APK](https://github.com/white055510-dev/kedebiao/releases/latest)** · 约 3.5 MB · Android 5.0（API 21）及以上 · 包名 `com.baishihao.kedebiao.pro`
+
+下载 `kedebiao-x.xxx-google-release.apk` 直接安装即可。手机提示「未知来源」时，在设置里给浏览器/文件管理器放行一次。
+
+> **签名提醒**：仓库不含正式证书，这个 APK 用调试证书签名，与商店版**签名不同、不能覆盖升级**。装之前先在旧版里导出课表备份，卸载旧版再装，否则会报「应用未安装」。想长期用、想收更新，还是走下面的商店渠道。
+
+### 商店渠道
+
 | 渠道 | 包名 | 说明 |
 |---|---|---|
 | Google Play | `com.baishihao.kedebiao.pro` | 推荐，可直接升级 |
 | 酷安 / 应用商店 | `com.baishihao.kedebiao` | 华为、小米、OPPO、VIVO 等 |
 | 自行编译 | `com.baishihao.kedebiao` | 见下节 |
 
-> 三个渠道包名不同，**不能互相覆盖安装**；切换渠道前请先导出课表备份。
+> 各渠道包名/签名不同，**不能互相覆盖安装**；切换渠道前请先导出课表备份。
 
 ## 自行编译
 
