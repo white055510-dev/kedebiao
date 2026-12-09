@@ -471,21 +471,7 @@ class ScheduleActivity : BaseActivity() {
                 R.id.nav_feedback -> {
                     ui.drawerLayout.closeDrawer(GravityCompat.START)
                     ui.drawerLayout.postDelayed({
-                        val email = "357221851@qq.com"
-                        androidx.appcompat.app.AlertDialog.Builder(this)
-                                .setTitle("联系作者")
-                                .setMessage("邮箱：$email\n\nGitHub Issues：\n${Const.URL_GITHUB_ISSUES}\n\n使用问题、教务系统适配建议，推荐提到 Issues，方便其他人一起看、一起解决。")
-                                .setPositiveButton("复制邮箱") { _, _ ->
-                                    val clip = android.content.ClipData.newPlainText("联系邮箱", email)
-                                    (getSystemService(android.content.Context.CLIPBOARD_SERVICE)
-                                            as android.content.ClipboardManager).setPrimaryClip(clip)
-                                    Toasty.success(this, "邮箱已复制", Toasty.LENGTH_SHORT).show()
-                                }
-                                .setNeutralButton("打开 Issues") { _, _ ->
-                                    com.baishihao.kedebiao.utils.Utils.openUrl(this, Const.URL_GITHUB_ISSUES)
-                                }
-                                .setNegativeButton("关闭", null)
-                                .show()
+                        ContactDialog.show(this)
                     }, 360)
                     return@setNavigationItemSelectedListener true
                 }

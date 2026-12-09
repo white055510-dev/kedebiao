@@ -8,6 +8,30 @@
 
 ## 一、版本更新
 
+### 2026-12-09（深夜）：开源到 GitHub
+
+仓库地址：https://github.com/white055510-dev/kedebiao （public，Apache-2.0）
+
+#### 1. 公开前清理仓库内敏感信息
+- `app/build.gradle`：删除硬编码的 `keyAlias` / `keyPassword` / `storePassword` / `storeFile`，改为读取根目录 `secrets.properties`；文件不存在时 release 包不签名，debug 不受影响。
+- `App.kt`：AppCenter 密钥从明文中移除，改由 `BuildConfig.APPCENTER_SECRET` 注入，未配置时不启动崩溃上报。
+- `gradle.properties`：注释掉本机的 `org.gradle.java.home`（原值指向作者机器的 JDK 路径，会让其他人构建直接失败）。
+- 新增 `secrets.properties.example` 作为模板；`secrets.properties`、`local.properties`、`*.jks` 全部加入 `.gitignore`。
+
+#### 2. 联系作者改为两个邮箱 + Issues
+- 侧栏「吐个槽」与选学校页 ⚠️ 原先各写一份 `AlertDialog`，现合并为共用组件，只维护一处。
+- 新增 `utils/ContactDialog.kt` + `res/layout/dialog_contact.xml`：三行可点条目 —— QQ 邮箱 `357221851@qq.com`（点击复制）、Gmail `white055510@gmail.com`（点击复制）、GitHub Issues（点击打开浏览器）。
+- 整行可点而非只有按钮，`contentDescription` 设为完整邮箱，读屏软件能念出来。
+- `Const.kt` 新增 `URL_GITHUB_REPO` / `URL_GITHUB_ISSUES`。
+
+#### 3. 开源配套文档
+- `README.md` 重写：功能清单、与上游的差异对照表、编译环境与步骤、目录结构、数据与隐私说明、已知限制。
+- 新增 `NOTICE`：按 Apache 2.0 第 4 条保留原作者 YZune（杨增）署名，并列出本项目对原作品的修改。
+- 新增 `.gitattributes`：`gradlew` 强制 LF，避免 Windows 克隆后在 Linux/macOS 上执行报 `$'\r'`。
+- `.gitignore` 重写，补齐 `.idea/`、密钥文件、打包产物。
+
+---
+
 ### 2026-12-09（下）
 
 #### 1. 主页日期右侧新增天气

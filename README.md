@@ -140,5 +140,7 @@ app/src/main/java/com/baishihao/kedebiao/
 
 ## 反馈
 
-- 使用问题、教务适配建议：[GitHub Issues](https://github.com/white055510-dev/kedebiao/issues)
-- 邮箱：357221851@qq.com
+- 使用问题、教务适配建议：[GitHub Issues](https://github.com/white055510-dev/kedebiao/issues)（推荐，方便其他人一起看）
+- 邮件：`357221851@qq.com` ／ `white055510@gmail.com`
+
+App 内「侧栏 → 吐个槽」和选学校页的 ⚠️ 都能打开同一个对话框，点邮箱那一行即复制。

@@ -210,23 +210,9 @@ class SchoolListActivity : BaseTitleActivity(), OnQuickSideBarTouchListener {
         setupSearchBox()
     }
 
-    /** 与侧栏"吐个槽"一致的联系对话框：邮箱 + GitHub Issues 双通道 */
+    /** 与侧栏"吐个槽"一致的联系对话框（共用 ContactDialog） */
     private fun showContactDialog() {
-        val email = "357221851@qq.com"
-        androidx.appcompat.app.AlertDialog.Builder(this)
-                .setTitle("联系作者")
-                .setMessage("邮箱：$email\n\nGitHub Issues：\n${Const.URL_GITHUB_ISSUES}\n\n没收录的学校、解析失败的教务系统，推荐提到 Issues，方便其他人一起看。")
-                .setPositiveButton("复制邮箱") { _, _ ->
-                    val clip = android.content.ClipData.newPlainText("联系邮箱", email)
-                    (getSystemService(android.content.Context.CLIPBOARD_SERVICE)
-                            as android.content.ClipboardManager).setPrimaryClip(clip)
-                    es.dmoral.toasty.Toasty.success(this, "邮箱已复制", es.dmoral.toasty.Toasty.LENGTH_SHORT).show()
-                }
-                .setNeutralButton("打开 Issues") { _, _ ->
-                    com.baishihao.kedebiao.utils.Utils.openUrl(this, Const.URL_GITHUB_ISSUES)
-                }
-                .setNegativeButton("关闭", null)
-                .show()
+        com.baishihao.kedebiao.utils.ContactDialog.show(this)
     }
 
     private fun setupSearchBox() {
