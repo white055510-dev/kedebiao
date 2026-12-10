@@ -1,11 +1,25 @@
 # 课的表 (kedebiao)
 
-一个干净、够用的安卓课程表 App：数据全在本地、无账号、无广告。
-本项目基于 [WakeUp 课程表开源版](https://github.com/YZune/WakeupSchedule_Kotlin)（Apache 2.0）改造，在其基础上重做了上课提醒、加入了长按拖拽调课与主页天气。
+> **长按拖拽调课 · 锁屏上课提醒 · 主页天气 · 免费开源**
+
+一个干净、够用的安卓课程表 App：数据全在本地、无账号、无广告、不上传课表。
+基于 [WakeUp 课程表开源版](https://github.com/YZune/WakeupSchedule_Kotlin)（Apache 2.0）改造，重做了上课提醒，加入长按拖拽调课与主页天气。
 
 [下载 APK](https://github.com/white055510-dev/kedebiao/releases/latest) ｜ [Google Play](https://play.google.com/store/apps/details?id=com.baishihao.kedebiao.pro) ｜ [酷安](https://www.coolapk.com/apk/159120) ｜ [更新日志](CHANGELOG.md)
 
 ---
+
+## 界面预览
+
+**教务导入 · 自动识别教务类型，支持联网搜索本校教务系统**
+
+<img src="screenshots/01-school-list.png" width="300" alt="选择学校：自动识别教务类型、联网搜索、输入网址直达">
+
+**天气与反馈**
+
+| 主页天气 · 手动选城市，不申请定位权限 | 联系作者 · 邮箱 + GitHub Issues |
+|:---:|:---:|
+| <img src="screenshots/02-weather.png" width="390" alt="天气详情：当前温度与今日区间"> | <img src="screenshots/03-contact.png" width="390" alt="联系作者：QQ 邮箱、Gmail 与 GitHub Issues"> |
 
 ## 功能
 
